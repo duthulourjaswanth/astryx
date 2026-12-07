@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [meta/astryx](https://github.com/meta/astryx), Meta's open-source design system (in beta), kept as a component kit for client and personal websites. It ships 150+ accessible React components, brand theming with CSS variables, dark mode, templates and a CLI. It's built on React 19 and StyleX, and you can still style it with Tailwind, CSS modules or plain CSS. Docs, Storybook and a sandbox are at [astryx.atmeta.com](https://astryx.atmeta.com), and starter apps for Next.js and Vite are in `apps/`.
+
+---
+
 <!-- SYNC CONTRACT: Architecture changes require documentation updates. -->
 
 <div align="center">
